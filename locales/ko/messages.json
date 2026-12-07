@@ -1,0 +1,20 @@
+{
+  "extName": { "message": "엔트리 댓글 이미지" },
+  "extDescription": { "message": "엔트리 댓글에 이미지 올리기 버튼을 추가하고, space.playentry.org/uploads 링크를 이미지로 보여줍니다." },
+  "addImage": { "message": "이미지 올리기" },
+  "uploading": { "message": "이미지 올리는 중…" },
+  "uploaded": { "message": "이미지 링크를 넣었어요" },
+  "errNotImage": { "message": "이미지 파일만 올릴 수 있어요." },
+  "errTooBig": { "message": "이미지는 5MB 이하만 올릴 수 있어요." },
+  "errLogin": { "message": "로그인한 뒤에 올릴 수 있어요." },
+  "errModeration": { "message": "엔트리 이미지 검수를 통과하지 못했어요." },
+  "errUpload": { "message": "업로드에 실패했어요: $DETAIL$", "placeholders": { "detail": { "content": "$1" } } },
+  "imageAlt": { "message": "첨부 이미지" },
+  "popupTitle": { "message": "엔트리 댓글 이미지" },
+  "optRender": { "message": "업로드 링크를 이미지로 보기" },
+  "optButtonOnPosts": { "message": "엔트리 이야기 글쓰기 칸에도 버튼 넣기" },
+  "optAutoSubmit": { "message": "업로드 후 바로 등록하기" },
+  "optMaxHeight": { "message": "이미지 최대 높이" },
+  "popupHint": { "message": "댓글 칸의 이미지 버튼을 누르거나, 댓글 칸에 이미지를 붙여넣거나 끌어다 놓으세요." },
+  "popupSaved": { "message": "저장했어요" }
+}

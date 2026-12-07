@@ -1,0 +1,20 @@
+{
+  "extName": { "message": "Entry Comment Images" },
+  "extDescription": { "message": "Adds an image upload button to Entry comments and shows space.playentry.org/uploads links as images." },
+  "addImage": { "message": "Add image" },
+  "uploading": { "message": "Uploading image…" },
+  "uploaded": { "message": "Image link added" },
+  "errNotImage": { "message": "Only image files can be uploaded." },
+  "errTooBig": { "message": "Images must be 5 MB or smaller." },
+  "errLogin": { "message": "Log in to Entry to upload images." },
+  "errModeration": { "message": "The image did not pass Entry's image check." },
+  "errUpload": { "message": "Upload failed: $DETAIL$", "placeholders": { "detail": { "content": "$1" } } },
+  "imageAlt": { "message": "Attached image" },
+  "popupTitle": { "message": "Entry Comment Images" },
+  "optRender": { "message": "Show upload links as images" },
+  "optButtonOnPosts": { "message": "Also add the button to the Entry Story post box" },
+  "optAutoSubmit": { "message": "Post the comment right after uploading" },
+  "optMaxHeight": { "message": "Max image height" },
+  "popupHint": { "message": "Click the image button in a comment box, or paste or drop an image into it." },
+  "popupSaved": { "message": "Saved" }
+}
