@@ -1,20 +1,157 @@
 {
-  "extName": { "message": "Entry Comment Images" },
-  "extDescription": { "message": "Adds an image upload button to Entry comments and shows space.playentry.org/uploads links as images." },
-  "addImage": { "message": "Add image" },
-  "uploading": { "message": "Uploading image…" },
-  "uploaded": { "message": "Image link added" },
-  "errNotImage": { "message": "Only image files can be uploaded." },
-  "errTooBig": { "message": "Images must be 5 MB or smaller." },
-  "errLogin": { "message": "Log in to Entry to upload images." },
-  "errModeration": { "message": "The image did not pass Entry's image check." },
-  "errUpload": { "message": "Upload failed: $DETAIL$", "placeholders": { "detail": { "content": "$1" } } },
-  "imageAlt": { "message": "Attached image" },
-  "popupTitle": { "message": "Entry Comment Images" },
-  "optRender": { "message": "Show upload links as images" },
-  "optButtonOnPosts": { "message": "Also add the button to the Entry Story post box" },
-  "optAutoSubmit": { "message": "Post the comment right after uploading" },
-  "optMaxHeight": { "message": "Max image height" },
-  "popupHint": { "message": "Click the image button in a comment box, or paste or drop an image into it." },
-  "popupSaved": { "message": "Saved" }
+  "extName": {
+    "message": "Entry Comment Images"
+  },
+  "extDescription": {
+    "message": "Adds an image upload button to Entry comments and shows space.playentry.org/uploads links as images."
+  },
+  "addImage": {
+    "message": "Add image"
+  },
+  "uploading": {
+    "message": "Uploading image…"
+  },
+  "uploaded": {
+    "message": "Image link added"
+  },
+  "errNotImage": {
+    "message": "Only image files can be uploaded."
+  },
+  "errTooBig": {
+    "message": "Images must be 5 MB or smaller."
+  },
+  "errLogin": {
+    "message": "Log in to Entry to upload images."
+  },
+  "errModeration": {
+    "message": "The image did not pass Entry's image check."
+  },
+  "errUpload": {
+    "message": "Upload failed: $DETAIL$",
+    "placeholders": {
+      "detail": {
+        "content": "$1"
+      }
+    }
+  },
+  "imageAlt": {
+    "message": "Attached image"
+  },
+  "popupTitle": {
+    "message": "Entry Comment Images"
+  },
+  "optRender": {
+    "message": "Show upload links as images"
+  },
+  "optButtonOnPosts": {
+    "message": "Also add the button to the Entry Story post box"
+  },
+  "optAutoSubmit": {
+    "message": "Post the comment right after uploading"
+  },
+  "optMaxHeight": {
+    "message": "Max image height"
+  },
+  "popupHint": {
+    "message": "Click the image button in a comment or Entry Story box, or paste (Ctrl+V) or drop an image into it. The smiley button opens your stickers and emoji."
+  },
+  "popupSaved": {
+    "message": "Saved"
+  },
+  "emoticons": {
+    "message": "Emoticons"
+  },
+  "emoticonTitle": {
+    "message": "My emoticons"
+  },
+  "emoticonNote": {
+    "message": "Shows to everyone as a sticker. Only images that pass Entry's image check are saved."
+  },
+  "emoticonAdd": {
+    "message": "Add emoticon"
+  },
+  "emoticonInsert": {
+    "message": "Attach as sticker"
+  },
+  "emoticonDelete": {
+    "message": "Remove from list"
+  },
+  "emoticonEmpty": {
+    "message": "No emoticons yet. Press + to upload images, or hover a sticker in a comment and press + to save it."
+  },
+  "emoticonUploading": {
+    "message": "Uploading emoticon…"
+  },
+  "emoticonAdded": {
+    "message": "Emoticon added"
+  },
+  "emoticonSave": {
+    "message": "Save to my emoticons"
+  },
+  "emoticonSaved": {
+    "message": "Saved to my emoticons"
+  },
+  "emoticonAlready": {
+    "message": "Already in your emoticons"
+  },
+  "emoticonAlt": {
+    "message": "Emoticon"
+  },
+  "optEmoticonSize": {
+    "message": "Emoticon size"
+  },
+  "stickerFallback": {
+    "message": "Entry doesn't take custom stickers here, so the emoticon was posted as a link."
+  },
+  "stickerDropped": {
+    "message": "Entry posted the comment without the sticker."
+  },
+  "emoticonDetach": {
+    "message": "Remove emoticon"
+  },
+  "stickerTaken": {
+    "message": "An Entry sticker was already attached, so the emoticon was left out."
+  },
+  "gifNotSquare": {
+    "message": "A GIF that isn't square may look stretched as a sticker."
+  },
+  "tabStickers": {
+    "message": "Stickers"
+  },
+  "tabEmoji": {
+    "message": "Emoji"
+  },
+  "emojiNote": {
+    "message": "Goes inside the text like a character. People without the extension see :name:. Only images that pass Entry's image check are saved."
+  },
+  "emojiNamePlaceholder": {
+    "message": "Name (e.g. cat)"
+  },
+  "emojiAdd": {
+    "message": "+ Image"
+  },
+  "emojiEmpty": {
+    "message": "No emoji yet. Type a name and upload an image. Typing :name: in a comment adds it right away."
+  },
+  "emojiUploading": {
+    "message": "Uploading emoji…"
+  },
+  "emojiAdded": {
+    "message": "Emoji added"
+  },
+  "emojiDelete": {
+    "message": "Remove from list"
+  },
+  "emojiSave": {
+    "message": "Save to my emoji"
+  },
+  "emojiSaved": {
+    "message": "Saved to my emoji"
+  },
+  "emojiAlready": {
+    "message": "Already in your emoji"
+  },
+  "emojiTooLong": {
+    "message": "Comments are limited to 500 characters, so no more emoji fit."
+  }
 }

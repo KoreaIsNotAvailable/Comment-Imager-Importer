@@ -1,4 +1,4 @@
-const DEFAULTS = { render: true, buttonOnPosts: false, autoSubmit: false, maxHeight: 320 };
+const DEFAULTS = { render: true, buttonOnPosts: true, autoSubmit: false, maxHeight: 320, emoticonSize: 80 };
 
 document.querySelectorAll('[data-i18n]').forEach((el) => {
   const msg = chrome.i18n.getMessage(el.dataset.i18n);
@@ -9,14 +9,12 @@ const $ = (id) => document.getElementById(id);
 const saved = $('saved');
 let savedTimer = null;
 
-function showSaved() {
-  saved.hidden = false;
-  clearTimeout(savedTimer);
-  savedTimer = setTimeout(() => (saved.hidden = true), 2500);
-}
-
 function save(patch) {
-  chrome.storage.sync.set(patch, showSaved);
+  chrome.storage.sync.set(patch, () => {
+    saved.hidden = false;
+    clearTimeout(savedTimer);
+    savedTimer = setTimeout(() => (saved.hidden = true), 2500);
+  });
 }
 
 chrome.storage.sync.get(DEFAULTS, (s) => {
@@ -24,10 +22,13 @@ chrome.storage.sync.get(DEFAULTS, (s) => {
     $(key).checked = !!s[key];
     $(key).addEventListener('change', (e) => save({ [key]: e.target.checked }));
   }
-  const range = $('maxHeight');
-  const out = $('maxHeightOut');
-  range.value = s.maxHeight;
-  out.textContent = `${s.maxHeight}px`;
-  range.addEventListener('input', () => (out.textContent = `${range.value}px`));
-  range.addEventListener('change', () => save({ maxHeight: Number(range.value) }));
+
+  for (const key of ['maxHeight', 'emoticonSize']) {
+    const range = $(key);
+    const out = $(`${key}Out`);
+    range.value = s[key];
+    out.textContent = `${s[key]}px`;
+    range.addEventListener('input', () => (out.textContent = `${range.value}px`));
+    range.addEventListener('change', () => save({ [key]: Number(range.value) }));
+  }
 });

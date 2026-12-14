@@ -1,10 +1,14 @@
 :root {
   --eic-max-height: 320px;
+  --eic-emoticon-size: 80px;
 }
 
-/* ---------- "Add image" button ---------- */
+.eic-btn-wrap {
+  display: flex;
+  gap: 12px;
+}
+
 .eic-btn-wrap.eic-in-toolbar {
-  /* Sits next to Entry's floated "스티커" button */
   float: left;
   position: relative;
   height: 20px;
@@ -13,7 +17,6 @@
 }
 
 .eic-btn-wrap.eic-standalone {
-  display: flex;
   margin-top: 8px;
 }
 
@@ -56,11 +59,6 @@
   }
 }
 
-.eic-hidden-input {
-  display: none !important;
-}
-
-/* ---------- Upload links shown as images ---------- */
 .eic-link {
   display: block;
   width: fit-content;
@@ -97,7 +95,262 @@
   word-break: break-all;
 }
 
-/* ---------- Toast ---------- */
+.eic-link.eic-emo {
+  display: inline-block;
+  margin: 2px;
+  vertical-align: bottom;
+  border-radius: 0;
+}
+
+.eic-img.eic-emoticon,
+.eic-anchor > img.eic-emoticon {
+  height: var(--eic-emoticon-size);
+  width: auto;
+  max-width: calc(var(--eic-emoticon-size) * 3);
+  max-height: none;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
+.eic-link.eic-emo:hover .eic-img {
+  filter: none;
+}
+
+.eic-emo-save {
+  position: absolute;
+  z-index: 2147483645;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #2c313d;
+  color: #fff;
+  font-size: 16px;
+  line-height: 19px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.eic-emo-save[hidden] {
+  display: none;
+}
+
+.eic-attach {
+  position: relative;
+  display: inline-block;
+  margin-top: 8px;
+}
+
+.eic-attach img {
+  display: block;
+  width: 105px;
+  height: 105px;
+  object-fit: contain;
+}
+
+.eic-attach-x {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #2c313d;
+  color: #fff;
+  font-size: 13px;
+  line-height: 20px;
+  cursor: pointer;
+}
+
+.eic-panel {
+  position: absolute;
+  z-index: 2147483646;
+  width: 332px;
+  max-height: 380px;
+  overflow-y: auto;
+  padding: 12px;
+  border: 1px solid #e3e5ea;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.16);
+  color: #2c313d;
+  font-size: 13px;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.eic-tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #e3e5ea;
+}
+
+.eic-tab {
+  padding: 6px 10px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  background: none;
+  color: #8a8f99;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.eic-tab[aria-pressed='true'] {
+  border-bottom-color: #2c313d;
+  color: #2c313d;
+}
+
+.eic-panel-note {
+  margin: 0 0 10px;
+  color: #8a8f99;
+  font-size: 11px;
+}
+
+.eic-emoji-form {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.eic-emoji-name {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 8px;
+  border: 1px solid #d5d8de;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.eic-emoji-add {
+  padding: 6px 10px;
+  border: 0;
+  border-radius: 6px;
+  background: #2c313d;
+  color: #fff;
+  font-size: 13px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.eic-grid.eic-emoji-grid {
+  grid-template-columns: repeat(8, 1fr);
+  gap: 6px;
+}
+
+.eic-emoji-grid .eic-tile-pick {
+  padding: 3px;
+}
+
+/* custom emoji in comments, sized like a character */
+.eic-emoji-wrap {
+  display: inline;
+}
+
+.eic-emoji {
+  display: inline-block;
+  width: auto;
+  height: 1.4em;
+  max-width: 3em;
+  margin: 0 0.05em;
+  vertical-align: -0.35em;
+  object-fit: contain;
+}
+
+.eic-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+
+.eic-tile {
+  position: relative;
+  aspect-ratio: 1;
+}
+
+.eic-tile-pick,
+.eic-tile-add {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 4px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: #f4f5f7;
+  cursor: pointer;
+}
+
+.eic-tile-pick:hover {
+  border-color: #c9ccd3;
+  background: #eceef2;
+}
+
+.eic-tile-pick img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.eic-tile-add {
+  border: 1px dashed #c9ccd3;
+  background: #fff;
+  color: #8a8f99;
+  font-size: 24px;
+}
+
+.eic-tile-add:hover {
+  border-color: #8a8f99;
+  color: #2c313d;
+}
+
+.eic-tile-del {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #2c313d;
+  color: #fff;
+  font-size: 12px;
+  line-height: 18px;
+  cursor: pointer;
+  opacity: 0;
+}
+
+.eic-tile:hover .eic-tile-del,
+.eic-tile-del:focus-visible {
+  opacity: 1;
+}
+
+.eic-tile-loading {
+  border-radius: 8px;
+  background: linear-gradient(90deg, #f0f1f4, #e1e3e8, #f0f1f4);
+  background-size: 200% 100%;
+  animation: eic-shimmer 1.2s linear infinite;
+}
+
+@keyframes eic-shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+.eic-panel-empty {
+  margin: 10px 0 0;
+  color: #8a8f99;
+}
+
 .eic-toast {
   position: fixed;
   left: 50%;

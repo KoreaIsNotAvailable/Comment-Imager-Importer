@@ -1,20 +1,157 @@
 {
-  "extName": { "message": "엔트리 댓글 이미지" },
-  "extDescription": { "message": "엔트리 댓글에 이미지 올리기 버튼을 추가하고, space.playentry.org/uploads 링크를 이미지로 보여줍니다." },
-  "addImage": { "message": "이미지 올리기" },
-  "uploading": { "message": "이미지 올리는 중…" },
-  "uploaded": { "message": "이미지 링크를 넣었어요" },
-  "errNotImage": { "message": "이미지 파일만 올릴 수 있어요." },
-  "errTooBig": { "message": "이미지는 5MB 이하만 올릴 수 있어요." },
-  "errLogin": { "message": "로그인한 뒤에 올릴 수 있어요." },
-  "errModeration": { "message": "엔트리 이미지 검수를 통과하지 못했어요." },
-  "errUpload": { "message": "업로드에 실패했어요: $DETAIL$", "placeholders": { "detail": { "content": "$1" } } },
-  "imageAlt": { "message": "첨부 이미지" },
-  "popupTitle": { "message": "엔트리 댓글 이미지" },
-  "optRender": { "message": "업로드 링크를 이미지로 보기" },
-  "optButtonOnPosts": { "message": "엔트리 이야기 글쓰기 칸에도 버튼 넣기" },
-  "optAutoSubmit": { "message": "업로드 후 바로 등록하기" },
-  "optMaxHeight": { "message": "이미지 최대 높이" },
-  "popupHint": { "message": "댓글 칸의 이미지 버튼을 누르거나, 댓글 칸에 이미지를 붙여넣거나 끌어다 놓으세요." },
-  "popupSaved": { "message": "저장했어요" }
+  "extName": {
+    "message": "엔트리 댓글 이미지"
+  },
+  "extDescription": {
+    "message": "엔트리 댓글에 이미지 올리기 버튼을 추가하고, space.playentry.org/uploads 링크를 이미지로 보여줍니다."
+  },
+  "addImage": {
+    "message": "이미지 올리기"
+  },
+  "uploading": {
+    "message": "이미지 올리는 중…"
+  },
+  "uploaded": {
+    "message": "이미지 링크를 넣었어요"
+  },
+  "errNotImage": {
+    "message": "이미지 파일만 올릴 수 있어요."
+  },
+  "errTooBig": {
+    "message": "이미지는 5MB 이하만 올릴 수 있어요."
+  },
+  "errLogin": {
+    "message": "로그인한 뒤에 올릴 수 있어요."
+  },
+  "errModeration": {
+    "message": "엔트리 이미지 검수를 통과하지 못했어요."
+  },
+  "errUpload": {
+    "message": "업로드에 실패했어요: $DETAIL$",
+    "placeholders": {
+      "detail": {
+        "content": "$1"
+      }
+    }
+  },
+  "imageAlt": {
+    "message": "첨부 이미지"
+  },
+  "popupTitle": {
+    "message": "엔트리 댓글 이미지"
+  },
+  "optRender": {
+    "message": "업로드 링크를 이미지로 보기"
+  },
+  "optButtonOnPosts": {
+    "message": "엔트리 이야기 글쓰기 칸에도 버튼 넣기"
+  },
+  "optAutoSubmit": {
+    "message": "업로드 후 바로 등록하기"
+  },
+  "optMaxHeight": {
+    "message": "이미지 최대 높이"
+  },
+  "popupHint": {
+    "message": "댓글 칸이나 엔트리 이야기 칸의 이미지 버튼을 누르거나, 이미지를 붙여넣기(Ctrl+V)하거나 끌어다 놓으세요. 웃는 얼굴 버튼으로 내 스티커와 이모지를 쓸 수 있어요."
+  },
+  "popupSaved": {
+    "message": "저장했어요"
+  },
+  "emoticons": {
+    "message": "이모티콘"
+  },
+  "emoticonTitle": {
+    "message": "내 이모티콘"
+  },
+  "emoticonNote": {
+    "message": "모두에게 스티커로 보여요. 엔트리 이미지 검수를 통과한 이미지만 저장돼요."
+  },
+  "emoticonAdd": {
+    "message": "이모티콘 추가"
+  },
+  "emoticonInsert": {
+    "message": "스티커로 붙이기"
+  },
+  "emoticonDelete": {
+    "message": "목록에서 지우기"
+  },
+  "emoticonEmpty": {
+    "message": "아직 이모티콘이 없어요. + 를 눌러 이미지를 올리거나, 댓글의 스티커에 마우스를 올려 + 로 저장하세요."
+  },
+  "emoticonUploading": {
+    "message": "이모티콘 올리는 중…"
+  },
+  "emoticonAdded": {
+    "message": "이모티콘을 추가했어요"
+  },
+  "emoticonSave": {
+    "message": "내 이모티콘에 저장"
+  },
+  "emoticonSaved": {
+    "message": "내 이모티콘에 저장했어요"
+  },
+  "emoticonAlready": {
+    "message": "이미 저장한 이모티콘이에요"
+  },
+  "emoticonAlt": {
+    "message": "이모티콘"
+  },
+  "optEmoticonSize": {
+    "message": "이모티콘 크기"
+  },
+  "stickerFallback": {
+    "message": "여기서는 엔트리가 커스텀 스티커를 받지 않아서 이모티콘을 링크로 올렸어요."
+  },
+  "stickerDropped": {
+    "message": "엔트리가 스티커를 빼고 댓글을 올렸어요."
+  },
+  "emoticonDetach": {
+    "message": "이모티콘 빼기"
+  },
+  "stickerTaken": {
+    "message": "엔트리 스티커가 이미 붙어 있어서 이모티콘은 빠졌어요."
+  },
+  "gifNotSquare": {
+    "message": "GIF가 정사각형이 아니면 스티커가 늘어나 보일 수 있어요."
+  },
+  "tabStickers": {
+    "message": "스티커"
+  },
+  "tabEmoji": {
+    "message": "이모지"
+  },
+  "emojiNote": {
+    "message": "글자처럼 글 사이에 들어가요. 확장 프로그램이 없는 사람에게는 :이름: 으로 보여요. 엔트리 이미지 검수를 통과해야 저장돼요."
+  },
+  "emojiNamePlaceholder": {
+    "message": "이름 (예: 고양이)"
+  },
+  "emojiAdd": {
+    "message": "+ 이미지"
+  },
+  "emojiEmpty": {
+    "message": "아직 이모지가 없어요. 이름을 쓰고 이미지를 올려 보세요. 댓글에 :이름: 을 치면 바로 들어가요."
+  },
+  "emojiUploading": {
+    "message": "이모지 올리는 중…"
+  },
+  "emojiAdded": {
+    "message": "이모지를 추가했어요"
+  },
+  "emojiDelete": {
+    "message": "목록에서 지우기"
+  },
+  "emojiSave": {
+    "message": "내 이모지에 저장"
+  },
+  "emojiSaved": {
+    "message": "내 이모지에 저장했어요"
+  },
+  "emojiAlready": {
+    "message": "이미 저장한 이모지예요"
+  },
+  "emojiTooLong": {
+    "message": "댓글은 500자까지라서 이모지를 더 넣을 수 없어요."
+  }
 }
